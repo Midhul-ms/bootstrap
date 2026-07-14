@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- bootstrap -->
+   <!-- css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- js -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <style>
+  
+    *{
+    margin: 0;
+    padding: 0;
+    font-family: "Pliant", sans-serif;
+
+
+}
+.masterhead{
+  background-size: cover;
+  min-height: 60vh;
+  position: relative;
+  color: white;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.05);
+}
+
+  
+
+     </style>
+     </head>
+     <body>
+        <!-- navbar -->
+         <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid  p-3 bg bg-warning">
+    <a class="navbar-brand font-extrabold" href="#">SUNRISE HOSPITALS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Bookings</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Doctors
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Physician</a></li>
+            <li><a class="dropdown-item" href="#">Dentist </a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Dermatologist</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Join Us</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- body -->
+<div class="masterhead" style="background-image: url('./hos.jpg');">
+  <div class="color-overlay d-flex justify-content-center align-items-center">
+    <h1>Sunrise Hospitals</h1>
+
+  </div>
+
+</div>
+ <section>
+        <div class="row border border-green-500 inset-shadow-sm inset-shadow-green-500/50 mx-10 px-30 py-10 rounded-lg bd-green-100 ">
+            <h1 class="text-3xl text-center my-5 font-medium text-green-600">About Us</h1>
+            <p text text-justify>Sunrise Hospitals is a trusted healthcare institution committed to providing exceptional medical care with compassion, innovation, and excellence. Our team of highly qualified doctors, experienced nurses, and dedicated healthcare professionals work together to deliver personalized treatment using advanced medical technology and modern facilities. We offer a wide range of healthcare services, including emergency care, specialized treatments, diagnostic services, surgery, maternity care, and preventive health programs. At Sunrise Hospitals, patient well-being is our highest priority, and we strive to create a safe, comfortable, and caring environment for every individual. With a commitment to quality healthcare, ethical practices, and continuous improvement, we aim to enhance the health and quality of life of our community while building lasting relationships based on trust and care.</p>
+        </div>
+       
+
+
+     </section>
+  <div class="row w-100 p-2 bg-warning">
+    <div class="col-3">
+     <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dr.Denil Jacop</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Book Now</a>
+  </div>
+  </div>
+</div>
+<div class="col-3">
+     <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQA3gMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAACAAEDBAYFBwj/xAA+EAABAwIEAwUHAgMGBwAAAAABAAIDBBEFBiExEkFREyJhgZEHFBVCcaHBI7EyUoJEYtHh8PEWJDRDcqLC/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAdEQEBAQEAAwEBAQAAAAAAAAAAAQIRAyExEiJB/9oADAMBAAIRAxEAPwDYhGEwCIBdWRDZOEgnARIdEBZKycBCkESScIGTp7JWQIIZHtijc+RzWMaLuc42AHUo15P7Y8Xn9/psJZKW0zYxJLG11uNxOnF4ADbxUtV0se9qtFSSmLCKM1paSHTSO4Izb+XS5+y4UHtOx1wJdDSOaXEtvGdB03WAhhlqJmxxsJc51mgLcUHs8xutgYbMgYRfvuN/Rctb465xb8d/DfabUmVoxHC4XRfNJTykOH9JBB9VvsLxGkxaiZV0Eolhd00LTzBHIrzum9lNWIXdviDWvt3S0XsudlKoxLKWdW4HWkGKpl7OVrdnEjuSD0ATO+3hrFk69fIQ2RpiF0rmAoSjIQkKAChKkKEoqMoVIQgKCMhCUZQkIIymRuCFUWgiCEIwtM9EAnTBGAiHCcJkQQIBEmCJAkkkggdeI5jw2pxbPWK00hse0u1ztbNDG2Xt1r3CxGJOo6PNuIzFzXySUcZDGau4wSC36nurGnTHuqGRMs01HO6pmAlm2aSNG/RelQgNDRZeNw5px/DqwsbTUbXOebQveS4c7aaXW8wnNbsUwoSUzIffhZvZF2hf0Xj1n37e3NnyNpbuBeS+0uk7HN+EVre4TIzhfbS7Xaj0KsOzHm2pxZ9M+ZsDWb9hSF4Gtv4idfQLqZipq3GcKpIZ4w6sgroS+YMLWakDTfk7YXWs/wA1nU/U41h3TJN2sRY9DyTlev8Ax4rOUBTFFZMUAEICjKEqAEJCMoSigKEhGUJQAUNkRTKiwESEIlpgYRBAEQQEiCEFEEDhEhCJAk6YJ1A43WKr6Z8eb6mNsf6dTT9q2QjaS7Tb/wBFtAVUxCmZLw1AZeaDvNtz8FnyTsdfFr81jnUlMInzujd2jWkkmM+fetbzuuhkTDmNpa2J4cO0eJQebXXuCFx8wVdVPROp6aNzoSC6Qs1dbXkqmVTUOfIx+JYiRIBcGE6eGq8fHvk78ekwujNSYxSObORckFvCfG5N/srE0fZtjYQC+SUEgbX/AMgPss5x14dTGBk72QuA7aVjWadLbn0XbfP29VG1pv2d3Ejra35KZnbxjf8AM6meSXG+90JT7pjuvbJyceG3t6YpikUx2RDICiQlOACmTlCUAlCURQlRQFCjKBBZBRBAEQK2wMIkARICCMIAiugJPdDdEgdOhSugJLmkq1ZX01E+BlTKGvqJBFCwC7nuPQbm258EVk8y0vwurE8Z/QkN7fy9QhwhrZalr4atzGDUhtvRXs0CSUSfO1j+DhGpFhe467n7LO02GsqJg6mdJE0jvCN1tV5PLj83r2eLydjb4vi8UEUNPA4y1Mrg1kbTdxV2ipHQRkOsZ+APkA5DbTwCo4FhNHh4D44i6ocNZHHiefMrQ0jOGsicRd0juC3hYk/a6vix76x5tznFJCd0GM1HwzHIKOaLgp63u0swOnaAXMbuhtcjrtvuZ+huvRK85imOycpjsqgSUJTlMUAFCURQEqVTEoCURQFOBkJKIoCirA2RAoAUQWmBhEgCIIDRBRgo2lAQRBAiugJLQAk7BSQsuS538AIB+quQwB0YcSSGPcbHrfRFcypc6GNjiAA91tdFjcqumxnE/wDiqqcXwunNPRMdtHCNC8dC46+S0PtMqjh2VquZhs5kZaCOpCDLsVFSZbwqhE8TexiY2QFwFjbVFQZha6hxpwmB92q4myN/uvGjv/n1Cx+ZM0wYViLaTDoI5qoazSF1mt6DTc6r1XNOHCvwhzmi0tO/tGnw2I9Pwvn7FKE0WYalkhLuOQyhx5h2qm73KYn9PbMq4jR4rhjamm7rx3Zo3G7mO6Hr4FaPCWOmrZJyP04m8DD1cT3j9gPVeZ5Iw73enixDD3uFZUt7OVpJLJO9ZoI6t5H8Fet0kcdHTRwA6Nba/Xx/KW8ynO6cH2k0hqcn108fF29C0VkBbuHxHiHrYjzXRpvd8UpYagsbwPhZJxN01cLqTG5IXYRXRvLrOgew3abatK5Ps7JkyPgrnEue6iic49e6B+AsRpNUYbKHEwd9ny3NiqMjXMcWvBa4bgrUxtL5XP0sDYKvilI2pp3vAtI0HhK10ZopildMVUCUJTlCUAlCU52QoGcgROQIqcFECowUV1WUgKIFRBECglCIFR3RBAd0QKAFSQt45WtGxcAguuY2GEB9zG5tpQNwD8w+n4VvDnOLZYpCCWS2cRz0Bv57qEntJBYcLvlPK/8ArknpR2NbJFbga6Pjb+320VVj/bE18uUpGR3LpH7fU2C0eFxU1dW9g4x2hAmLeZHLy0/ZYrH5K/PTXx09Q6hwMSARPhhMlRUluzgL2a2+xuuThFdjWXs2YfSSVnxBrwY4ZXxmOSwGrHi3QDry3WVe0PZxmWE7SA7+IXzdmirbV5xxDsx+nC7sB4lmh+9/RfRbaqKqpo6mBxsdbHcHmD4hfPWc6D4VnbGIyLMkqHVEZ6tk79/IuI8lnXxcz29B9jkUlVJUySX7CkPCy/OR1z9mn7+C9Ne8iqYNT8pXA9nOGfCcn0IkZwzVDPeJAdwX6gHxAsPJaJgs8vPNWe4l+qWOvtgle87CGZ3o0hcrIX/L5UwOFp/sLb+TQArWaJODKOJP5mikA/qH+ao5LfxYZhrRtHh8I9dfwpwapgAaIx8u6I2I0UMRuOdid+qnvyUGRrofd6qRh0F7t+hVUrq5h/6tgtoIxr11K5JWwxQkpEoCUQ5KAlIoSgYlCkUN0VMCiBUQKIFVlICiCjBCIFBICiaVGCiBQSgqxSMMrnsabO4CQehFrfdVAVdw8ljw7lJdl/G1x+yCxTvkddzdHfPGRz8Fcmhjq4mluj+F0d9tHCx/CrxD9QOvw3Ng7x6Kdk3ZuLZm2dcG42IvuqrLZJo58Jyxg1HVsEdQGcUjQbka2sVNjeEQVWNYVWPuJI5XAEDXQEjX1U0dQRC2R38UQcD9eIn/AAUjqj3mow4bObMXP8mkflRV+N/uxqpLDsu1vIByBA7yxntHy0cUzHl+ohju2slFHUEC+jbvF/DhD1tqIh1RUxP1vwgjyT4axza00cnC+KmPaQuOpbe4t5Au8ipZ07x2Q0MYGgDhAsB0QFxDbgjwUkh4Y3Ecgqcb+6wdCT91IihmRofgElG6J8r5o2s7JpALruAtcnmdPqQqmExfDZocN92lpwIGBoe4O7jBY94E31P1XNz58SpqmHEqEyPjY1naRxi5BY/jabcxfdUMNzdiOLNbV4jSMoQbxxsZ3nEX316nks3X5+t4xd3kehxPuL2sOSnDrhYxtXW3dJxvaw85JbfYaLQYVXGqBbwg8LQC8G+qzPJNN78NzOq2ZCwdjydqfL/dcIru5kY0xwy37wdw28FwSV0jiFyFIlCSqESgJTkoLoGKElOShKKMFGCogUV1USAorqMFOCiJQUQKiBRAoJQVaiePdxG8ENdKCHj5SLWVHiU3vErIGxsjjdE5/wCoX8trIO/S0/DC9jn8fEeIEjYqdoEkQ47FzNQVQp618bmse1oAG4N1b7RvCGBxaLG4DfujUeez4o/hqWixY6ZxYWnlt+L+alhzBQYewVeI1TIY4tS5/XYADcnU7dFVmwOsoXvjqoqgwMZeOSmhMgeRy01b9SvM82vqQ6IzOc+MOPC1t9PIknw1K5S677ddZzz09mwLN2D4pidSaCuEheWcLHMcxxsO9oQCtRhV3zVNT8skpDT1aBp+5Xjvs1poKd81U5zO27FjCb6DiJJ+zQvXsKe4YJRzxt4mSRiS46ON/wArrPccb6vHVfM0xuaDrZQRNIAuqzalj/DwUnai9wdFeChmCmrKxghpo2lgF3lz7eS4EOX8RZJG80waDbvPcBw+Fuq2DZgWkO581JBIJWmPdzRqOoXPXj/X10x5dZnI5L8IkibGS6MvPzSEmw5rrYdSup2d93Fxa3GyT2R1dOYZr2abXBs5p5EFDCyem7heZYTs47j6qTxyGvJrU5VHMpH6Av1XCJVzFZu1q3ji7rdAqBK25nJQEpEoSgTiguk4oSikUJSJQlAQKIFRgpwqiW6e6jBRAoJAUQKjThCpQUFU8+5OaCQS4AW+iQNkM73sp5HREh4aS0jcEIDw+olaA6fQN2H8x8V0Iq+5u4+iydPiBIu5rnnmbq4zEeH/ALD1Rr4qtjm2FvqVns15PwrMUXHKHQ1Q2njNnefIj6qFmKu/lI8lK3FXWNylivMqrB8SypUvgbUGppZNGvY2zhbw8yvdsrANypg7XD+ww3B/8AV5hmOR1Y8CwK6Jz98NpaanfRSkMjDBwuA0aAFEei1NDHN3mHhd4Lnyx1UFwWlzeoWNj9qNP81FOPRXYfahhTrdvDUN/punTlaNlbyeLWROlPG2aG4c1cUZ6y3VN/UkcD0ewgp/j+BO1gqJrnXutJRWmhqeMieMf3ZWeHVLEJxBA54JNxoPFZmHMFG2UCF8r3O0sYrFdOrlM1G+R7S0WFgd91UctxvqeaApyUBKyFdCSkShJQMShSJQkopEoLpFCVAYThJJaQYThJJAQRXTJIDCQ/iSSQBLTwy6vjbfqND6rnVc0lDUtjicXNLQe/qkkg6lHKZWXe1norLooyNWN9E6SopyUVO+TvRgrI5nw+B2ME98BkLQ1odYeiZJByHYfANbOP1cq88EbXABuiSSzWorSxtD9Au3g0LH1DOIbBOkpFr0TC2NbC2zRcDddOqFqGUeA/dJJbYcZ26ApJLIEoCUkkAkoeaZJAxQpJIr/9k=" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dr.Denil Jacop</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Book Now</a>
+  </div>
+</div>
+</div>
+<div class="col-3">
+     <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dr.Denil Jacop</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Book Now</a>
+  </div>
+</div>
+</div>
+
+<div class="col-3">
+     <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dr.Denil Jacop</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Book Now</a>
+  </div>
+</div>
+</div>
+</div>
+<section>
+  <div class="row justify-content-center bg-warning">
+       <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPzfZkvcenybBA7jVayUdDZUI_06L0VJE9fbndx7IT-A&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Ambulance-101</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Book Now</a>
+  </div>
+</div>
+</div>
+
+</section>
+<form class="row g-3 mt-3 me-2 p-5 bg-warning">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Phone Number</label>
+    <input type="number" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Choose...</option>
+      <option>...</option>
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">Zip</label>
+    <input type="text" class="form-control" id="inputZip">
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Check me out
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Sign in</button>
+  </div>
+</form>
+<footer class="bg-body-tertiary text-center">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #0082ca;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #333333;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2020 Copyright:
+    <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+        
+
+
+
+     </body>
+</html>
